@@ -1,0 +1,9 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../../apps/web/namespace.yaml
+  - ../../apps/web/configmap.yaml
+  - ../../apps/web/deployment.yaml
+  - ../../apps/web/service.yaml
+  - ../../apps/web/ingress.yaml
+  - ../../apps/web/hpa.yaml
